@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>PPDB SMK TI Bazma — Islamic Tech Boarding School</title>
+  <meta name="description" content="PPDB SMK TI Bazma: Sekolah berbasis teknologi dan nilai Islami dengan beasiswa penuh, asrama, dan praktik industri Pertamina.">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <div class="logo">
+        <img src="w.jpg" alt="SMK TI Bazma" />
+        <span>SMK TI Bazma</span>
+      </div>
+      <nav>
+        <a href="#tentang">Tentang</a>
+        <a href="#program">Program</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#pendaftaran" class="btn-nav">Daftar</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text fade-up">
+        <h1>PPDB SMK TI Bazma 2025</h1>
+        <p>Islamic Tech Boarding School dengan <strong>Beasiswa 100%</strong>, program SIJA (Sistem Informatika Jaringan & Aplikasi), serta pembinaan akhlak dan praktik industri di Pertamina.</p>
+        <div class="cta">
+          <a href="https://smktibazma.sch.id/" class="btn-primary">Daftar Sekarang</a>
+          <a href="#tentang" class="btn-outline">Lihat Info Lengkap</a>
+        </div>
+      </div>
+      <div class="hero-img fade-up delay">
+        <img src="q.jpg" alt="SMK TI Bazma">
+      </div>
+    </div>
+  </section>
+
+  <section id="tentang" class="section">
+    <div class="container grid-3">
+      <div class="card">
+        <h2>Tentang Kami</h2>
+        <p>SMK TI Bazma adalah sekolah teknologi berbasis asrama dan nilai Islami. Kami mempersiapkan generasi muda dengan keterampilan digital, karakter islami, dan kesiapan kerja industri.</p>
+      </div>
+      <div class="card">
+        <h2>Visi & Misi</h2>
+        <p>menjadi sekolah yang melahirkan generasi berkarakter unggul, berkepribadian Islami, mandiri, berprestasi, dan menebar manfaat.</p>
+      </div>
+      <div class="card">
+        <h2>Jurusan</h2>
+        <p><strong>SIJA</strong> — Sistem Informatika Jaringan & Aplikasi. Fokus pada pemrograman, jaringan komputer, administrasi server, dan keamanan siber.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="program" class="section light">
+    <div class="container">
+      <h2 class="center">Program Unggulan</h2>
+      <div class="programs">
+        <div class="card prog">
+          <div class="icon">🎓</div>
+          <div>
+            <strong>Beasiswa Penuh (4 Tahun)</strong>
+            <p>Pembiayaan penuh untuk siswa terpilih dengan prestasi akademik dan karakter unggul.</p>
+          </div>
+        </div>
+        <div class="card prog">
+          <div class="icon">🏠</div>
+          <div>
+            <strong>Asrama Islami</strong>
+            <p>Lingkungan berasrama dengan pembinaan spiritual dan kegiatan karakter islami setiap hari.</p>
+          </div>
+        </div>
+        <div class="card prog">
+          <div class="icon">🏭</div>
+          <div>
+            <strong>Magang Industri</strong>
+            <p>Praktik kerja di perusahaan mitra seperti Pertamina, meningkatkan kesiapan karier siswa.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeri" class="section">
+    <div class="container">
+      <h2 class="center">Galeri Kegiatan</h2>
+      <div class="gallery">
+        <img src="d.png" alt="Kelas">
+        <img src="uy.png" alt="Asrama">
+        <img src="c.png" alt="Kegiatan siswa">
+      </div>
+    </div>
+  </section>
+
+  <section id="pendaftaran" class="section light">
+    <div class="container reg-wrap">
+      <div class="card elegant">
+        <h3>Alur & Syarat Pendaftaran</h3>
+        <ol class="step-list">
+          <li>Isi formulir online resmi SMK TI Bazma</li>
+          <li>Unggah dokumen pendukung</li>
+          <li>Tes seleksi dan wawancara</li>
+          <li>Pengumuman hasil seleksi</li>
+        </ol>
+        <div class="contact-box">
+          <p class="label">Kontak:</p>
+          <div class="contact-row">
+            <span>📍 Ciampea, Bogor</span>
+            <span>☎️ 0811-1144-339</span>
+            <span>✉️ info@smktibazma.com</span>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card elegant">
+        <h3>Form Pendaftaran Singkat</h3>
+        <form onsubmit="event.preventDefault();alert('Terima kasih! Form terkirim (demo).');">
+          <input type="text" placeholder="Nama Lengkap" required>
+          <input type="text" placeholder="Tempat, Tanggal Lahir" required>
+          <input type="tel" placeholder="Nomor WhatsApp" required>
+          <input type="email" placeholder="Email Aktif" required>
+          <textarea placeholder="Alamat Lengkap" rows="3"></textarea>
+          <button class="btn-primary full">Kirim</button>
+        </form>
+      </aside>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container foot">
+      <div>
+        <strong>SMK TI Bazma</strong><br>
+        <span class="small">Islamic Tech Boarding School • Bogor</span>
+      </div>
+      <div class="small">© <span id="year"></span> SMK TI Bazma</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
